@@ -1,17 +1,61 @@
+# Video Hosting Backend System
+
+A comprehensive video hosting backend API built with modern JavaScript technologies and best practices. This system provides a robust backend infrastructure for managing video content, user interactions, and social features.
+
+## 🎥 Project Overview
+
+This is a production-ready backend implementation that powers a video hosting platform. The system is designed with scalability and performance in mind, featuring comprehensive user management, video handling, and social interaction capabilities.
+
+## 🚀 Features
+
+- User authentication & authorization
+- Video upload & management
+- Like/dislike functionality
+- Commenting system with replies
+- Channel subscription system
+- User profile management
+- And many more...
+
+## 💻 Tech Stack
+
+- **Runtime**: Node.js
+- **Framework**: Express.js
+- **Database**: MongoDB with Mongoose
+- **Authentication**: JWT
+- **Security**: Bcrypt
+- **File Handling**: Multer
+- **Cloud Storage**: Cloudinary
+
+## 🌟 Best Practices Implemented
+
+- JWT Authentication
+- Access & Refresh Tokens
+- Password Encryption
+- Secure File Upload
+- Error Handling
+- API Response Standards
+- Database Schema Design
+- MVC Architecture
+
+## 🎯 Contributing Guidelines
+
+This is a learning-focused project that requires complete implementation of all features. To contribute:
+
+1. Fork the repository
+2. Complete ALL controller implementations in the `controllers` folder
+3. Test thoroughly
+4. Reach out through:
+   - [Gmail](vedraj2004@gmail.com)
+   
+
+> **Note**: We only accept complete implementations. Partial work will not be merged.
+
  
-# Summary of this project
 
-This project is a complex backend project that is built with nodejs, expressjs, mongodb, mongoose, jwt, bcrypt, and many more. This project is a complete backend project that has all the features that a backend project should have.
-We are building a complete video hosting website similar to youtube with all the features like login, signup, upload video, like, dislike, comment, reply, subscribe, unsubscribe, and many more.
+## � API Documentation
 
-Project uses all standard practices like JWT, bcrypt, access tokens, refresh Tokens and many more. We have spent a lot of time in building this project and we are sure that you will learn a lot from this project.
+Detailed API documentation is available in the project wiki. The API follows RESTful principles and provides comprehensive endpoints for all features.
 
 ---
-Top Contributer to complete all TODOs
 
-1. Spiderman (just sample)  [Link to Repo](https://www.youtube.com/@chaiaurcode)
-
---- 
-## How to contribute in this open source Project
-
-First, please understand that this is not your regular project to merge your PR. This repo requires you to finish all assignments that are in controller folder. We don't accept half work, please finish all controllers and then reach us out on [Discord](https://hitesh.ai/discord) or [Twitter](https://twitter.com/@hiteshdotcom) and after checking your repo, I will add link to your repo in this readme.
+Built with ❤️ by VedarajD007
